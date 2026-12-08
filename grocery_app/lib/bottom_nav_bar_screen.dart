@@ -1,5 +1,4 @@
 
-
 import 'package:flutter/material.dart';
 import 'package:grocery_app/Cart_screen.dart';
 import 'package:grocery_app/Favourite_screen.dart';
@@ -7,6 +6,8 @@ import 'package:grocery_app/account_screen.dart';
 import 'package:grocery_app/explore_screen.dart';
 import 'package:grocery_app/home_screen.dart';
 import 'package:grocery_app/login_screen.dart';
+
+
 class BottomNavBarScreen extends StatefulWidget {
 const BottomNavBarScreen({super.key});
 

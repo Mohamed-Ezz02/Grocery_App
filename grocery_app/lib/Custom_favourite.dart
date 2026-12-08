@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:grocery_app/Favourite_model.dart';
+import 'package:grocery_app/Favourite_Items.dart';
 
 class CustomFavourite extends StatelessWidget {
-  final FavouriteModel myFavourite;
+  final FavouriteItems myFavourite;
   const CustomFavourite({super.key, required this.myFavourite});
 
   @override

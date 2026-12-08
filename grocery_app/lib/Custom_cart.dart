@@ -3,7 +3,7 @@ import 'package:grocery_app/Cart_2.dart';
 
 
 class CustomCart extends StatelessWidget {
-  final Cart_2 details;
+  final Cart details;
   const CustomCart({super.key,
   required this.details});
 
