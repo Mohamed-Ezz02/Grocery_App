@@ -5,6 +5,8 @@ import 'package:grocery_app/widgets/Custom_container.dart';
 import 'package:grocery_app/widgets/CustomRow.dart';
 import 'package:grocery_app/widgets/Search.dart';
 import 'package:grocery_app/second_ListView.dart';
+import 'package:smooth_page_indicator/smooth_page_indicator.dart';
+
 
 class HomeScreen extends StatelessWidget {
   const new({super.key});
@@ -121,18 +123,34 @@ List<String> images = [
        "assets/banner3.png",
 ];
 
-class HomeSlider extends StatelessWidget {
+class HomeSlider extends StatefulWidget {
   const new({super.key});
 
   @override
+  State<HomeSlider> createState() => _HomeSliderState();
+}
+
+class _HomeSliderState extends State<HomeSlider> {
+  int counter = 0;
+  @override
   Widget build(BuildContext context) {
-    return CarouselSlider (
+    return Stack (
+       alignment: Alignment.bottomCenter,
+      children: [
+        CarouselSlider(
       options: CarouselOptions(
         height: 150.0,
         autoPlay: true,
         enlargeCenterPage: true,
         viewportFraction: 1.0,
-      ),
+           autoPlayAnimationDuration: Duration(seconds: 1),
+
+            onPageChanged: (index, reason) {
+              setState(() {
+                counter = index;
+              });
+            },
+          ),
 
       items: images.map((i) {
         return Builder(
@@ -147,6 +165,17 @@ class HomeSlider extends StatelessWidget {
           },
         );
       }).toList(),
+    ),
+    Padding(
+          padding: const EdgeInsets.only(bottom: 10),
+          child: AnimatedSmoothIndicator(
+            activeIndex: counter,
+            count: images.length,
+
+            effect: ExpandingDotsEffect(activeDotColor: Colors.green),
+          ),
+        ),
+      ],
     );
   }
 }

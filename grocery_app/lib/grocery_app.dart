@@ -16,7 +16,7 @@ class GroceryApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: const BottomNavBarScreen(),
+      home: const HomeScreen(),
     );
   }
 }
