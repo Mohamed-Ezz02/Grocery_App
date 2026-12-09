@@ -7,7 +7,8 @@ class ProductDetail extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Column(
+      body: SingleChildScrollView(
+        child: Column(
         children: [
           ColoredBox(color: Color(0xffF2F3F2)),
           Container(
@@ -25,8 +26,7 @@ class ProductDetail extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [InkWell(
                     onTap: () => Navigator.pop(context),
-                    
-                    child: Icon(Icons.arrow_back_ios)), Icon(Icons.upload)],
+                    child: Icon(Icons.arrow_back_ios)), Icon(Icons.favorite_outline)],
                 ),
                 Image.asset("assets/Big Apple.png", height: 199, width: 329),
                 SizedBox(height: 34),
@@ -164,16 +164,24 @@ class ProductDetail extends StatelessWidget {
                 DetailsRow(image: "assets/stars.png", title: "Review"),
                 SizedBox(height: 20),
 
-                CustomClick(
-                  title: "Add To Basket",
-                  color: Color(0xff53B175),
-                  colorfont: Color(0xffFCFCFC),
+               SizedBox(
+                width: double.infinity,
+                height: 180,
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: CustomClick(
+                    title: "Add To Basket",
+                    color: Color(0xff53B175),
+                    colorfont: Color(0xffFCFCFC),
+                  ),
+                 ),
                 ),
-              ],
+               ],
             ),
           ),
         ],
       ),
+      )
     );
   }
 }

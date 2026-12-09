@@ -44,14 +44,13 @@ class WelcomFirstScreen extends StatelessWidget {
             ),
             SizedBox(height: 40),
             InkWell(
-              onTap: () => Navigator.push(
-                context,
+              onTap: (){
+                Navigator.pushReplacement(context,
                 MaterialPageRoute(
-                  builder: (context) {
-                    return LoginScreen();
-                  },
+                  builder: (context) => LoginScreen(),
                 ),
-              ),
+              );
+              },
 
               child: CustomClick(
                 title: "Get Started",

@@ -167,7 +167,7 @@ class _HomeSliderState extends State<HomeSlider> {
       }).toList(),
     ),
     Padding(
-          padding: const EdgeInsets.only(bottom: 10),
+          padding: const EdgeInsets.only(bottom: 10.0),
           child: AnimatedSmoothIndicator(
             activeIndex: counter,
             count: images.length,

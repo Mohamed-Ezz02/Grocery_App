@@ -17,13 +17,9 @@ class _SplashScreenState extends State<SplashScreen> {
   }
 
   void nextPage() {
-    Future.delayed(Duration(seconds: 10), () {
-      Navigator.push(
-        context,
-        MaterialPageRoute(
-          builder: (context) {
-            return WelcomFirstScreen(); 
-          },
+    Future.delayed(Duration(seconds: 3), () {
+      Navigator.pushReplacement(context,
+        MaterialPageRoute(builder: (context) => WelcomFirstScreen(),
         ),
       );
     });
