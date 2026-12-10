@@ -19,7 +19,7 @@
 </table>
 
 
-## 🔐 App Interface
+## 🛍️ App Interface
 <h3 align="center">App Interfaces</h3>
 
 <table align="center">
